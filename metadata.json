@@ -1,0 +1,6 @@
+{
+  "name": "Diwetse Enterprise",
+  "description": "A decor and catering business website showcasing services for baby showers, funerals, parties, and weddings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
